@@ -7,7 +7,6 @@
 		xmlns:viewModels="clr-namespace:UIBase.ViewModels"
 		xmlns:qc="http://QuickConverter.CodePlex.com/"
 		navigation:RadWindowInteropHelper.ShowInTaskbar="True" 
-        navigation:RadWindowInteropHelper.Icon="pack://application:,,,/Resources/qiwi.ico"           
  
  
  
@@ -30,9 +29,6 @@ ItemsSource="{Binding Messages }" ItemTemplate="{StaticResource ListBoxCustomTem
 
     </Grid>
 
-    <telerik:RadWindow.Icon>
-        <Image Source="pack://application:,,,/Resources/qiwi.ico" Height="24"/>
-    </telerik:RadWindow.Icon>
  
 
 

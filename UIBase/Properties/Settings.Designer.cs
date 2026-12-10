@@ -85,7 +85,7 @@ namespace UIBase.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("smtp@type1crm.ru")]
+        [global::System.Configuration.DefaultSettingValueAttribute("smtp@example.com")]
         public string SmtpLogin {
             get {
                 return ((string)(this["SmtpLogin"]));

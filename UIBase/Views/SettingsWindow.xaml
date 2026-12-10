@@ -6,7 +6,6 @@
 		xmlns:navigation="clr-namespace:Telerik.Windows.Controls.Navigation;assembly=Telerik.Windows.Controls.Navigation"
 		xmlns:viewModels1="clr-namespace:UIBase.ViewModels"
 		navigation:RadWindowInteropHelper.ShowInTaskbar="True" 
-        navigation:RadWindowInteropHelper.Icon="pack://application:,,,/Resources/qiwi.ico"           
      ResizeMode="NoResize" 
 
  
@@ -25,9 +24,6 @@
         <telerik:Label Content="Звуковой сигнал" HorizontalAlignment="Left" Margin="10,124,0,0" VerticalAlignment="Top"/>
     </Grid>
 
-    <telerik:RadWindow.Icon>
-        <Image Source="pack://application:,,,/Resources/qiwi.ico" Height="24"/>
-    </telerik:RadWindow.Icon>
 
 
 </telerik:RadWindow>

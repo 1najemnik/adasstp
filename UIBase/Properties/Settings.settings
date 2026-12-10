@@ -18,7 +18,7 @@
       <Value Profile="(Default)">Windows Pop-up Blocked.wav</Value>
     </Setting>
     <Setting Name="SmtpLogin" Type="System.String" Scope="User">
-      <Value Profile="(Default)">smtp@type1crm.ru</Value>
+      <Value Profile="(Default)">smtp@example.com</Value>
     </Setting>
     <Setting Name="SmtpPassword" Type="System.String" Scope="User">
       <Value Profile="(Default)" />

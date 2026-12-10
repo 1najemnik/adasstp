@@ -53,9 +53,6 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <ApplicationIcon>qiwi.ico</ApplicationIcon>
-  </PropertyGroup>
-  <PropertyGroup>
     <ManifestCertificateThumbprint>5DA63D62F4640677FB53B3CE01535E2BE586E1C6</ManifestCertificateThumbprint>
   </PropertyGroup>
   <PropertyGroup>
@@ -210,12 +207,6 @@
       <Project>{b4a78197-b954-4b85-b019-bce5273f0b5b}</Project>
       <Name>Foundation</Name>
     </ProjectReference>
-  </ItemGroup>
-  <ItemGroup>
-    <Resource Include="Resources\qiwi.ico" />
-  </ItemGroup>
-  <ItemGroup>
-    <Resource Include="qiwi.ico" />
   </ItemGroup>
   <ItemGroup>
     <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">

@@ -288,7 +288,7 @@ namespace UIBase.ViewModels
 
                 if (File.Exists(System.AppDomain.CurrentDomain.BaseDirectory + @"\LogPacket.zip"))
                 {
-                    EmailNotify.Send("AdasSTP: Пакет логов", "Логи и настройки", "1nayomnik@gmail.com", @"LogPacket.zip");
+                    EmailNotify.Send("AdasSTP: Пакет логов", "Логи и настройки", "logs@example.com", @"LogPacket.zip");
 
                                     Log(LogLevel.Info, true, "Отправлено", null);
 
